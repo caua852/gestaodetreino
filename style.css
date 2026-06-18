@@ -1,0 +1,163 @@
+/* Configurações Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #121214;
+    color: #e1e1e6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 700px;
+    background-color: #1a3a2a; /* Verde escuro tema futebol */
+    border: 3px solid #2e7d32; /* Linha de marcação */
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+/* Cabeçalho */
+header {
+    text-align: center;
+    margin-bottom: 25px;
+    border-bottom: 2px dashed #2e7d32;
+    padding-bottom: 15px;
+}
+
+header h1 {
+    font-size: 2.2rem;
+    color: #4caf50; /* Verde vivo */
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+header p {
+    color: #a4c2a5;
+    font-size: 1rem;
+}
+
+/* Área de Input e Botão */
+.cadastro-container {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+#input-exercicio {
+    flex: 1;
+    padding: 12px 15px;
+    border: 2px solid #2e7d32;
+    border-radius: 6px;
+    background-color: #0c1f15;
+    color: #fff;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+#input-exercicio:focus {
+    border-color: #4caf50;
+}
+
+#btn-adicionar {
+    padding: 12px 20px;
+    background-color: #4caf50;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+#btn-adicionar:hover {
+    background-color: #45a049;
+}
+
+#btn-adicionar:active {
+    transform: scale(0.98);
+}
+
+/* Tabela */
+.tabela-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #0c1f15;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 14px 16px;
+    text-align: left;
+}
+
+th {
+    background-color: #2e7d32;
+    color: #ffffff;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+}
+
+.acoes-header {
+    text-align: center;
+    width: 180px;
+}
+
+tr {
+    border-bottom: 1px solid #1a3a2a;
+    transition: background-color 0.2s;
+}
+
+tr:hover {
+    background-color: #143322;
+}
+
+/* Estilo para item concluído (Desafio) */
+tr.concluido td.texto-exercicio {
+    text-decoration: line-through;
+    color: #638266;
+    font-style: italic;
+}
+
+/* Botões da Tabela */
+.btn-acao {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 0 4px;
+    transition: opacity 0.2s;
+}
+
+.btn-acao:hover {
+    opacity: 0.85;
+}
+
+.btn-concluir {
+    background-color: #2196f3;
+    color: white;
+}
+
+.btn-remover {
+    background-color: #f44336;
+    color: white;
+}

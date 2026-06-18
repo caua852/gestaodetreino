@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel Prancheta Tática - Treino de Futebol</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>⚽ Prancheta Tática</h1>
+            <p>Planejamento de Treino de Futebol</p>
+        </header>
+
+        <main>
+            <section class="cadastro-container">
+                <input type="text" id="input-exercicio" placeholder="Digite o exercício (ex: Cruzamentos)..." autofocus>
+                <button id="btn-adicionar">Escalar Exercício</button>
+            </section>
+
+            <section class="tabela-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>📋 Atividade / Exercício</th>
+                            <th class="acoes-header">⚙️ Ações</th>
+                        </tr>
+                    </thead>
+                    <tbody id="lista-treino">
+                        </tbody>
+                </table>
+            </section>
+        </main>
+    </div>
+
+    <script href="script.js"></script>
+</body>
+</html>
